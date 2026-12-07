@@ -53,6 +53,5 @@ I am accustomed to working both in teams and independently, with a commitment to
 
 ## Contact
 - Email: [kadekpriananda12@gmail.com](mailto:kadekpriananda12@gmail.com)
-- LinkedIn: [linkedin.com/in/i-kadek-priananda-s-kom-fcns-37573934b](https://www.linkedin.com/in/i-kadek-priananda-s-kom-fcns-37573934b)
 
 
