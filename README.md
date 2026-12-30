@@ -1,57 +1,60 @@
 <h1 align="center">Hello, I'm Priananda</h1>
 
 <p align="center">
-I am a Full Stack Developer focusing on building website-based applications.<br/>
-I have experience developing various projects such as booking applications, admin dashboards,<br/>
-management systems, and other interactive platforms.<br/>
-I am accustomed to working both in teams and independently, with a commitment to continuous learning and implementation.
+I'm a full-stack web developer skilled in building scalable, maintainable, and modular web applications.<br/>
+Teamwork & Independent Work • Passionate about innovation
 </p>
 
-
-## Skills & TechStack
+## Technical Expertise
 
 ### Front-end
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://shields.io)
+![Vue.js](https://shields.io)
+![Nuxt.js](https://shields.io)
+![React.js](https://shields.io)
+![Next.js](https://shields.io)
 
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,vue.js,nuxt.js,react.js,next.js)](https://skillicons.dev)
 
 ### Back-end
-![Laravel](https://img.shields.io/badge/Laravel-F72C1F?style=for-the-badge&logo=laravel&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Go (Gin)](https://img.shields.io/badge/Go%20(Gin)-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-### Styling 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive-000000?style=for-the-badge&logo=googlechrome&logoColor=white)
-
-### State Management
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Pinia](https://img.shields.io/badge/Pinia-ED561B?style=for-the-badge&logo=pinia&logoColor=white)
+![Laravel PHP](https://shields.io)
+![Laravel Rust](https://shields.io)
 
 ### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://shields.io)
+![PostgreSQL](https://shields.io)
 
-### Interface
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white)
-![Consume API](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![UI Implementation](https://img.shields.io/badge/Figma_to_Code-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+### Architecture & Design Patterns
+- Modular Folder Architecture
+- Service Orchestration Pattern
+- Dependency Injection (DI)
 
+### Authentication & Authorization
+- JWT Authentication
+- Role & Permission
+- Token Expiration & Refresh
 
-### Tools & Workflow
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+### Frontend Performance
+- Component-Based Architecture
+- Code Splitting
+- Image Optimization
+
+### Backend Performance
+- Query Optimization
+- Database Indexing
+- API Caching
+- Rate Limiting
+
+### DevOps & Server Management
+- Deployment Automation
+- File Permissions
+- CORS Configuration
+- Process Monitoring & Logs
+
+### Code Review & Collaboration
+- Reviewing Team Code
+- Code Standards
+- Git Workflow
 
 ## Contact
 - Email: [kadekpriananda12@gmail.com](mailto:kadekpriananda12@gmail.com)
-
-
