@@ -11,9 +11,9 @@ Teamwork & Independent Work • Passionate about innovation
 
 [![Front_End](https://skillicons.dev/icons?i=js,html,vue,nuxt,react,next)](https://skillicons.dev)
 
-[![Back_End](https://skillicons.dev/icons?i=js,laravel,php,rust)](https://skillicons.dev)
+[![Back_End](https://skillicons.dev/icons?i=laravel,php,rust)](https://skillicons.dev)
 
-[![Back_End](https://skillicons.dev/icons?i=js,mysql,postgres)](https://skillicons.dev)
+[![Back_End](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev)
 
 
 ### Architecture & Design Patterns
