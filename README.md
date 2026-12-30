@@ -14,7 +14,7 @@ Teamwork & Independent Work • Passionate about innovation
 ![React.js](https://shields.io)
 ![Next.js](https://shields.io)
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,vue,nuxt,react.js,next)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,vue,nuxt,react,next)](https://skillicons.dev)
 
 ### Back-end
 ![Laravel PHP](https://shields.io)
