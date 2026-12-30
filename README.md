@@ -8,21 +8,13 @@ Teamwork & Independent Work • Passionate about innovation
 ## Technical Expertise
 
 ### Front-end
-![HTML5](https://shields.io)
-![Vue.js](https://shields.io)
-![Nuxt.js](https://shields.io)
-![React.js](https://shields.io)
-![Next.js](https://shields.io)
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,vue,nuxt,react,next)](https://skillicons.dev)
+[![Front_End](https://skillicons.dev/icons?i=js,html,vue,nuxt,react,next)](https://skillicons.dev)
 
-### Back-end
-![Laravel PHP](https://shields.io)
-![Laravel Rust](https://shields.io)
+[![Back_End](https://skillicons.dev/icons?i=js,laravel,php,rust)](https://skillicons.dev)
 
-### Database
-![MySQL](https://shields.io)
-![PostgreSQL](https://shields.io)
+[![Back_End](https://skillicons.dev/icons?i=js,mysql,postgres)](https://skillicons.dev)
+
 
 ### Architecture & Design Patterns
 - Modular Folder Architecture
@@ -55,6 +47,3 @@ Teamwork & Independent Work • Passionate about innovation
 - Reviewing Team Code
 - Code Standards
 - Git Workflow
-
-## Contact
-- Email: [kadekpriananda12@gmail.com](mailto:kadekpriananda12@gmail.com)
